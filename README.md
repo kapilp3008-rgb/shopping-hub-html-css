@@ -10,6 +10,6 @@ A practice e-commerce frontend website built using **HTML** and **CSS** during m
 - **Login Page** (`login.html`) — User login form
 - **Register Page** (`register.html`) — New user registration form
 
-## Tech Stack
-- HTML5
+## Tech Stack   
+- HTML5  
 - CSS3
